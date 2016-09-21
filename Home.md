@@ -1,7 +1,8 @@
 Welcome to the i-DeepTSS wiki!
 
 ## Required packages
-
+tensorflow (>r10)
+pytables
 
 ## Steps to train a model
 
