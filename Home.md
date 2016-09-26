@@ -1,8 +1,10 @@
-Welcome to the i-DeepTSS wiki!
+This wiki will be constantly updated to include the add-ons to the main framework FIDDLE. 
+
 
 ## Required packages
 tensorflow (>r10)
 pytables
+tqdm
 
 ## Steps to train a model
 
