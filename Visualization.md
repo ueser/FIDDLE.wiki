@@ -1,1 +1,1 @@
-> python visualization --runName experiment --makePng True --makeGif True
+    python visualization --runName experiment --makePng True --makeGif True
